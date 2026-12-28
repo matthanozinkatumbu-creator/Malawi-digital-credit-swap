@@ -1,0 +1,21 @@
+{
+  "name": "Malawi Digital Credit Swap",
+  "short_name": "Credit Swap",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#078b4b",
+  "description": "Buy, sell and convert Airtime in Malawi",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
